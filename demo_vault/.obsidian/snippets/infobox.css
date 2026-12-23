@@ -1,0 +1,19 @@
+.callout[data-callout="infobox"] {
+  float: right;
+  clear: right;
+  width: 280px;
+  margin: 0 0 1em 1.25em;
+  padding: 0.75em;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background-color: var(--background-secondary);
+}
+
+.callout[data-callout="infobox"] .callout-title {
+  display: none;
+}
+
+.callout[data-callout="infobox"] .callout-content table {
+  width: 100%;
+  font-size: 0.9em;
+}

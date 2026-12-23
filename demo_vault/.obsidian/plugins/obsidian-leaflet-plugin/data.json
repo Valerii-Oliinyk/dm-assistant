@@ -1,0 +1,240 @@
+{
+  "mapMarkers": [
+    {
+      "id": "WorldMap",
+      "lastAccessed": 1798053166464,
+      "markers": [
+        {
+          "id": "ID_6a5879a95a4a",
+          "type": "Country",
+          "loc": [
+            85.31757906409463,
+            969.5014116174975
+          ],
+          "link": "Аль Хулия",
+          "layer": "%5B%5BWorldMap.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": "",
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_288a1b182a69",
+          "type": "Country",
+          "loc": [
+            342.1365417361818,
+            657.1149395649014
+          ],
+          "link": "Калифэйт",
+          "layer": "%5B%5BWorldMap.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_186bdaea08da",
+          "type": "Country",
+          "loc": [
+            657.5196594822592,
+            1455.4172255825024
+          ],
+          "link": "Велиния",
+          "layer": "%5B%5BWorldMap.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_6bf9baaa1978",
+          "type": "Country",
+          "loc": [
+            247.12572802188237,
+            1477.8488600656417
+          ],
+          "link": "Билалия",
+          "layer": "%5B%5BWorldMap.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        }
+      ],
+      "overlays": [],
+      "shapes": [],
+      "files": [
+        "World/World.md"
+      ]
+    },
+    {
+      "id": "Калифэйт",
+      "lastAccessed": 1798055078395,
+      "markers": [
+        {
+          "id": "ID_8b6888287a9a",
+          "type": "Capital",
+          "loc": [
+            274.45599768195126,
+            736.9451681666613
+          ],
+          "link": "Шалал",
+          "layer": "%5B%5B%D0%9A%D0%B0%D0%BB%D0%B8%D1%84%D1%8D%D0%B9%D1%82.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            0.8537357148391312,
+            -0.5144131535517071
+          ],
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        }
+      ],
+      "overlays": [],
+      "shapes": [],
+      "files": []
+    },
+    {
+      "id": "Шалал",
+      "lastAccessed": 1798060320236,
+      "markers": [
+        {
+          "id": "ID_1a2829dab8fb",
+          "type": "Tavern",
+          "loc": [
+            2719.247255997371,
+            2188
+          ],
+          "link": "Три гуся",
+          "layer": "%5B%5Bshallal_al_thalathah.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        }
+      ],
+      "overlays": [],
+      "shapes": [],
+      "files": [
+        "World/Калифэйт/Шалал/Шалал.md"
+      ]
+    }
+  ],
+  "defaultMarker": {
+    "type": "default",
+    "iconName": "map-marker",
+    "color": "#dddddd",
+    "transform": {
+      "size": 6,
+      "x": 0,
+      "y": -2
+    }
+  },
+  "markerIcons": [
+    {
+      "type": "Tavern",
+      "iconName": "utensil-spoon",
+      "color": "#dddddd",
+      "alpha": 1,
+      "layer": true,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    },
+    {
+      "type": "Country",
+      "iconName": "map",
+      "color": "#dddddd",
+      "alpha": 1,
+      "layer": true,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    },
+    {
+      "type": "Capital",
+      "iconName": "star",
+      "color": "#dddddd",
+      "alpha": 1,
+      "layer": true,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    },
+    {
+      "type": "Town",
+      "iconName": "city",
+      "color": "#dddddd",
+      "alpha": 1,
+      "layer": true,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    }
+  ],
+  "color": "#dddddd",
+  "lat": 39.983334,
+  "long": -82.98333,
+  "notePreview": false,
+  "layerMarkers": true,
+  "previousVersion": "6.0.5",
+  "version": {
+    "major": 6,
+    "minor": 0,
+    "patch": 5
+  },
+  "warnedAboutMapMarker": false,
+  "copyOnClick": false,
+  "displayMarkerTooltips": "hover",
+  "displayOverlayTooltips": true,
+  "configDirectory": null,
+  "mapViewEnabled": true,
+  "mapViewParameters": {},
+  "enableDraw": true,
+  "defaultUnitType": "imperial",
+  "defaultTile": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+  "defaultTileDark": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+  "defaultAttribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors &copy; <a href=\"https://carto.com/attributions\">CARTO</a>",
+  "defaultTileSubdomains": "a,b,c,d"
+}
