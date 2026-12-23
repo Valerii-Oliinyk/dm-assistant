@@ -1,3 +1,5 @@
+![CI](https://github.com/Valerii-Oliinyk/dm-assistant/actions/workflows/ci.yml/badge.svg)
+
 # dm-assistant
 Dungeon Master's Assistant for running games in Obsidian.
 
