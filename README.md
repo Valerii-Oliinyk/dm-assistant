@@ -11,6 +11,6 @@ Initially, only these buttons will be added:
 * Location—opens the location map if available, or opens a map showing that location and zooms in on it.
 * Music—selects the current mood of the scene and plays the playlist you’ve chosen to match that mood. (Currently, only locally stored tracks are supported. In the future, I plan to add support for streaming platforms.)
 
-I also want to develop this project for my portfolio, and I’m committed to building it without using an LLM, since I want to figure everything out on my own and don’t want to include a project I didn’t write myself in my portfolio.
+I also want to develop this project for my portfolio, and I’m committed to building it without using an LLM to write code, since I want to figure everything out on my own and don’t want to include a project I didn’t write myself in my portfolio.
 
 *P.S. This isn’t the final description of the project, as development is actively underway and many details will be added later.

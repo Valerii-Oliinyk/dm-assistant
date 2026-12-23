@@ -228,9 +228,11 @@ __marimo__/
 /music/
 /private_vault/
 /eval/private/
+demo_vault/.obsidian/workspace*.json
 
 # Secrets, models, logs
 .env
 *token*.json
 /models/
 *.log
+
