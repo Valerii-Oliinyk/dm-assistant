@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private data
+/config.toml
+/recordings/
+/music/
+/private_vault/
+/eval/private/
+
+# Secrets, models, logs
+.env
+*token*.json
+/models/
+*.log
