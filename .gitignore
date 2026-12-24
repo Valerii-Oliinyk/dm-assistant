@@ -236,3 +236,7 @@ demo_vault/.obsidian/workspace*.json
 /models/
 *.log
 
+# Obsidian themes
+demo_vault/.obsidian/plugins/*/main.js
+demo_vault/.obsidian/plugins/*/styles.css
+demo_vault/.obsidian/themes/
